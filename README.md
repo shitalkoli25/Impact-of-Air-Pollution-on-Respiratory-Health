@@ -63,8 +63,6 @@ The following findings are reported in the original project report:
 impact-of-air-pollution-on-respiratory-health/
 │
 ├── README.md
-├── DATA_NOTES.md
-├── .gitignore
 └── reports/
     └── Air_Pollution_Report.docx
 ```
